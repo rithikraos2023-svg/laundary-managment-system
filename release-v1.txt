@@ -1,0 +1,8 @@
+Release Version 1.0
+
+Modules:
+- Customer Module
+- Order Module
+- Payment Module
+
+System ready for deployment
