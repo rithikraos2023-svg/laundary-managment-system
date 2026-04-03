@@ -1,0 +1,5 @@
+git add .
+git commit -m "Added customer module (Version Control)"
+git push
+- Update customer details
+- Delete customer
